@@ -1,0 +1,5 @@
+- Voice: third person, plain past tense, no adjectives of praise — the line reports what she did, not how she felt.
+- Specificity: three concrete actions in order (set the cup, counted the chairs, hands stopped), so the room is visible without any description of it.
+- Restraint: "pride" is never named; the reader supplies it from the order of the actions, the effort coming before the relief.
+- Earned inside the line: counting twice implies the difficulty was real and self-checked, not handed to her.
+- Landing: the sentence withholds its point until the final clause, so the quiet release arrives on the last word.
